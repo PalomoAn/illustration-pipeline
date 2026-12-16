@@ -11,4 +11,6 @@ painterly
 cel-shaded
 grayscale
 line-art
+# subject
+oc
  
